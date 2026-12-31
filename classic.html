@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ali Fathy — Builder, Egypt</title>
+<meta name="description" content="Ali Fathy — front-end builder in Egypt. Five storefronts, fifty Chrome extensions, and Madarek, an Arabic AI assistant that cites its sources.">
+<meta name="theme-color" content="#0b0b0c">
+<meta property="og:title" content="Ali Fathy — Builder, Egypt">
+<meta property="og:description" content="Sites, stores and browser tools, built end to end. Five storefronts, fifty Chrome extensions, one Arabic AI app.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23ec0613'/%3E%3Ctext x='32' y='45' font-family='Arial Black,Arial' font-size='34' font-weight='900' text-anchor='middle' fill='%230b0b0c'%3EAF%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/files/Anton-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/redesign.css">
+</head>
+<body>
+
+<!-- loader -->
+<div id="loader" aria-hidden="true">
+  <div class="ld-name">Fathy</div>
+  <div class="ld-right">
+    <span>Ali Fathy</span>
+    <span>Portfolio — 2026</span>
+    <span id="ldPct">00</span>
+  </div>
+  <div class="ld-bar" id="ldBar"></div>
+</div>
+
+<!-- top bar -->
+<header class="topbar" id="topbar">
+  <a class="logo" href="#top" aria-label="Ali Fathy — home">Ali Fathy</a>
+  <nav class="nav-right">
+    <div class="nav-links">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <button class="menu-btn" id="menuOpen" aria-label="Open menu">Menu <i></i></button>
+  </nav>
+</header>
+
+<!-- drawer -->
+<div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Menu">
+  <div class="drawer-bg" data-close></div>
+  <div class="drawer-panel">
+    <div class="drawer-top">
+      <span class="mono" style="color:rgba(0,0,0,.6)">Index — Ali Fathy</span>
+      <button class="drawer-close" data-close>Close ✕</button>
+    </div>
+    <nav class="drawer-nav">
+      <a href="#top" data-close><span>01</span>Home</a>
+      <a href="#work" data-close><span>02</span>Work<em>07 live</em></a>
+      <a href="#about" data-close><span>03</span>About</a>
+      <a href="#contact" data-close><span>04</span>Contact</a>
+    </nav>
+    <div>
+      <div class="drawer-marquee" aria-hidden="true">Ali Fathy —</div>
+      <div class="drawer-foot">
+        <a href="mailto:alifathy20071010@gmail.com">alifathy20071010@gmail.com</a>
+        <a href="https://github.com/alifathy20071010-eng" target="_blank" rel="noopener">GitHub ↗</a>
+        <span>Egypt — 2026</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero-glow"></div>
+    <div class="hero-grid"></div>
+
+    <div class="badge-wrap" aria-hidden="true">
+      <div class="badge-cord"></div>
+      <div class="badge">
+        <img class="bd-shot" src="assets/img/ali-badge.jpg" alt="Ali Fathy">
+        <div class="bd-name">Ali Fathy</div>
+        <div class="bd-role">Front-end / product</div>
+        <div class="bd-code">
+          <i style="height:11px"></i><i style="height:6px"></i><i style="height:14px"></i><i style="height:4px"></i><i style="height:9px"></i><i style="height:13px"></i><i style="height:5px"></i><i style="height:11px"></i><i style="height:7px"></i><i style="height:12px"></i><i style="height:4px"></i><i style="height:10px"></i><i style="height:14px"></i><i style="height:6px"></i><i style="height:9px"></i><i style="height:12px"></i>
+        </div>
+        <div class="bd-id">AF—2026 · EGYPT</div>
+      </div>
+    </div>
+
+    <div class="hero-top">
+      <p class="hero-lead">
+        I'm <strong>Ali Fathy</strong>, nineteen, and I build for the web from Egypt:
+        <strong>five storefronts</strong>, <strong>fifty Chrome extensions</strong>, and
+        <strong>Madarek</strong>, an Arabic assistant that answers with the page it came from.
+        <span class="sig">Everything here is live.</span>
+      </p>
+    </div>
+
+    <div class="hero-meta">
+      <span class="flag"><i></i> Based in Egypt — working remotely</span>
+      <a class="scrollcue mono" href="#statement" style="color:var(--white)"><i></i> Scroll</a>
+      <span class="mono" style="text-align:right">● Available for work<br><span style="color:var(--grey-2)">07 projects — all deployed</span></span>
+    </div>
+
+    <h1 class="hero-name">
+      <span class="ln"><span class="w1">Ali</span> <span class="w2">Fathy</span></span>
+    </h1>
+  </section>
+
+  <!-- ============ STATEMENT ============ -->
+  <section class="statement" id="statement">
+    <span class="mono">(00) — Introduction</span>
+    <div class="st-line" id="stLine">
+      <span class="w">I</span>
+      <span class="w">build</span>
+      <img class="st-chip" src="assets/img/chip-forma.jpg" alt="Screenshot of the Chrome extensions gallery">
+      <span class="w">sites,</span>
+      <span class="w hot">stores</span>
+      <img class="st-chip wide" src="assets/img/chip-mad.jpg" alt="Screenshot of Madarek, the Arabic AI assistant">
+      <span class="w">and</span>
+      <span class="w">browser</span>
+      <span class="w">tools</span>
+      <span class="w">that</span>
+      <span class="w">go</span>
+      <span class="w">from</span>
+      <span class="w">idea</span>
+      <span class="w">to</span>
+      <span class="w hot">live.</span>
+    </div>
+  </section>
+
+  <!-- ============ MARQUEE ============ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="mq-track" id="mqTrack">
+      <span>HTML</span><span class="dot">/</span><span class="alt">CSS</span><span class="dot">/</span><span>JavaScript</span><span class="dot">/</span><span class="alt">React</span><span class="dot">/</span><span>Three.js</span><span class="dot">/</span><span class="alt">GSAP</span><span class="dot">/</span><span>Tailwind</span><span class="dot">/</span><span class="alt">Python</span><span class="dot">/</span><span>RAG</span><span class="dot">/</span><span class="alt">Chrome APIs</span><span class="dot">/</span><span>GitHub Pages</span><span class="dot">/</span><span class="alt">Figma</span><span class="dot">/</span>
+    </div>
+  </div>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="services wrap" id="services">
+    <div class="sec-head">
+      <div>
+        <span class="mono">(01) — Services</span>
+        <h2 class="sec-title">Services</h2>
+      </div>
+      <p class="sec-note">What I do end to end, from the first layout to the URL. No handoff to a team I don't have.</p>
+    </div>
+
+    <div class="svc-grid">
+      <div class="svc-left">
+        <div>
+          <div class="svc-count"><span class="n">06</span><span class="mono">things I do myself</span></div>
+        </div>
+        <div class="svc-preview" id="svcPreview">
+          <img src="assets/img/forma-sm.jpg" alt="" class="on" data-svc="0">
+          <img src="assets/img/offcut-sm.jpg" alt="" data-svc="1">
+          <img src="assets/img/extensions-sm.jpg" alt="" data-svc="2">
+          <img src="assets/img/madarek-sm.jpg" alt="" data-svc="3">
+          <img src="assets/img/volta-sm.jpg" alt="" data-svc="4">
+          <img src="assets/img/tolerance-sm.jpg" alt="" data-svc="5">
+        </div>
+      </div>
+
+      <div class="svc-list" id="svcList">
+        <div class="svc-row" data-i="0">
+          <span class="num">01</span>
+          <span class="t">Front-end builds</span>
+          <span class="d">Design to code, motion included.</span>
+          <span class="arw">↗</span>
+        </div>
+        <div class="svc-row" data-i="1">
+          <span class="num">02</span>
+          <span class="t">Storefronts</span>
+          <span class="d">Product pages, carts, checkout.</span>
+          <span class="arw">↗</span>
+        </div>
+        <div class="svc-row" data-i="2">
+          <span class="num">03</span>
+          <span class="t">Chrome extensions</span>
+          <span class="d">Manifest V3. Fifty built.</span>
+          <span class="arw">↗</span>
+        </div>
+        <div class="svc-row" data-i="3">
+          <span class="num">04</span>
+          <span class="t">Arabic AI apps</span>
+          <span class="d">RAG answers with page citations.</span>
+          <span class="arw">↗</span>
+        </div>
+        <div class="svc-row" data-i="4">
+          <span class="num">05</span>
+          <span class="t">3D on the web</span>
+          <span class="d">Three.js, real geometry.</span>
+          <span class="arw">↗</span>
+        </div>
+        <div class="svc-row" data-i="5">
+          <span class="num">06</span>
+          <span class="t">Shipping</span>
+          <span class="d">Static hosting, Pages, domains.</span>
+          <span class="arw">↗</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCE ============ -->
+  <section class="exp wrap" id="experience">
+    <div class="sec-head">
+      <div>
+        <span class="mono">(02) — Experience</span>
+        <h2 class="sec-title">Experience</h2>
+      </div>
+      <p class="sec-note">What I've shipped, and where I study. Every card opens the thing itself.</p>
+    </div>
+
+    <div class="exp-grid">
+      <a class="card card-hero" href="https://alifathy20071010-eng.github.io/madarek-landing/" target="_blank" rel="noopener">
+        <div>
+          <span class="mono"><b>01</b> — Flagship / 2026</span>
+          <h3 style="margin-top:12px">Madarek</h3>
+          <p>An Arabic knowledge assistant for company documents. Upload a contract, ask in Arabic or English, get the answer with the page it came from — and a straight "not found" when the file doesn't say.</p>
+        </div>
+        <div>
+          <div class="shot"><img src="assets/img/madarek.jpg" alt="Madarek landing page with an Arabic answer citing page 32" loading="lazy"></div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:12px">
+            <span class="mono" style="color:rgba(0,0,0,.6)">Open the live site</span>
+            <span class="mono" style="color:#0a0a0a;font-size:16px">↗</span>
+          </div>
+        </div>
+      </a>
+
+      <div class="exp-side">
+        <a class="card card-sm" href="https://alifathy20071010-eng.github.io/extensions-gallery/" target="_blank" rel="noopener">
+          <div>
+            <span class="mono"><b>02</b> — Collection / 2026</span>
+            <h3 style="margin-top:10px">Fifty Chrome extensions</h3>
+          </div>
+          <p>Fifty working extensions in one gallery: video controllers, tab managers, downloaders, focus tools. Manifest V3, each with a real screenshot.</p>
+        </a>
+        <a class="card card-sm" href="https://alifathy20071010-eng.github.io/offcut-store/" target="_blank" rel="noopener">
+          <div>
+            <span class="mono"><b>03</b> — Concept commerce / 2026</span>
+            <h3 style="margin-top:10px">Five concept storefronts</h3>
+          </div>
+          <p>Five brands I invented to learn commerce, five design languages, five carts: prints, streetwear, precision tools, a 3D lamp, coffee. Designed and coded end to end.</p>
+        </a>
+      </div>
+    </div>
+
+    <div class="exp-row">
+      <a class="card card-xs" href="https://alifathy20071010-eng.github.io/" target="_blank" rel="noopener">
+        <span class="mono">04 — Education / 2025 → now</span>
+        <div>
+          <h4>Delta University</h4>
+          <span class="yr" style="display:block;margin-top:8px">Science &amp; technology — studying while I build</span>
+        </div>
+      </a>
+      <div class="card card-xs">
+        <span class="mono">05 — Coursework / 2025</span>
+        <div>
+          <h4>Egypt climate dashboard</h4>
+          <span class="yr" style="display:block;margin-top:8px">Records, cleaned and charted</span>
+        </div>
+      </div>
+      <div class="card card-xs">
+        <span class="mono">06 — Commissioned / 2026</span>
+        <div>
+          <h4>Two promo films</h4>
+          <span class="yr" style="display:block;margin-top:8px">A Git course promo, delivered. A coaching piece, in progress.</span>
+        </div>
+      </div>
+    </div>
+
+    <a class="cta-strip" href="#contact">
+      <div>
+        <span class="mono">(03) — Next</span>
+        <h3>Let's build yours next</h3>
+      </div>
+      <span class="cta-round">↗</span>
+    </a>
+  </section>
+
+  <!-- ============ VALUES / ABOUT ============ -->
+  <section class="values wrap" id="about">
+    <div class="sec-head">
+      <div>
+        <span class="mono">(03) — About</span>
+        <h2 class="sec-title">My values</h2>
+      </div>
+      <p class="sec-note">How the work gets made. Nothing on this page is a mockup — every link opens something live.</p>
+    </div>
+
+    <div class="val-grid">
+      <div class="val-intro">
+        <p>I'm nineteen, in Egypt, and I build alone. That means the layout, the code, the screenshots and the deploy are all mine — so the details are mine to get right.</p>
+        <p>I'd rather ship one thing that works than describe five that might.</p>
+        <dl class="facts">
+          <div><dt>Age</dt><dd>19</dd></div>
+          <div><dt>Based</dt><dd>Egypt — GMT+2</dd></div>
+          <div><dt>Does</dt><dd>Front-end, extensions, Arabic AI</dd></div>
+          <div><dt>Status</dt><dd>Available for work</dd></div>
+        </dl>
+      </div>
+      <div class="val-list" id="valList">
+        <div class="val-row">
+          <span class="vn">01</span>
+          <div>
+            <h3>Evidence over adjectives</h3>
+            <p>No invented clients, awards or numbers. If a claim is on this page, it opens in a browser.</p>
+          </div>
+        </div>
+        <div class="val-row">
+          <span class="vn">02</span>
+          <div>
+            <h3>Test it five times</h3>
+            <p>Every link clicked, every breakpoint opened — on a phone and on a desktop — before it ships.</p>
+          </div>
+        </div>
+        <div class="val-row">
+          <span class="vn">03</span>
+          <div>
+            <h3>Arabic is not a translation</h3>
+            <p>Right-to-left set properly and Arabic type sized for Arabic, not an English page mirrored at the end.</p>
+          </div>
+        </div>
+        <div class="val-row">
+          <span class="vn">04</span>
+          <div>
+            <h3>Small details, checked twice</h3>
+            <p>Spacing, focus states, the way a button answers a press. The boring parts are the product.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WORK ============ -->
+  <section class="work" id="work">
+    <div class="work-head">
+      <div>
+        <span class="mono">(04) — Selected work</span>
+        <h2 class="sec-title" style="margin-bottom:0">Selected work</h2>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:8px;align-items:flex-end">
+        <span class="mono">07 projects — all live</span>
+        <span class="mono" style="color:var(--grey-2);max-width:270px;text-align:right">01–05 are concept storefronts I invented and built</span>
+        <span class="work-hint"><i></i> Drag to explore</span>
+      </div>
+    </div>
+
+    <div class="rail-outer" id="railOuter">
+      <div class="rail" id="rail">
+        <a class="pcard" href="https://alifathy20071010-eng.github.io/forma-store/" target="_blank" rel="noopener">
+          <div class="pc-img"><span class="pc-tag">Concept</span><img src="assets/img/forma.jpg" alt="FORMA storefront home page" loading="lazy"></div>
+          <div class="pc-body">
+            <div class="pc-top"><span class="mono">01 — Concept storefront</span><span class="mono" style="color:var(--grey-2)">Prints</span></div>
+            <h3>Forma</h3>
+            <span class="pc-fact">Cream, editorial, slow. Objects that hold the light.</span>
+            <span class="pc-go">Open ↗</span>
+          </div>
+        </a>
+        <a class="pcard" href="https://alifathy20071010-eng.github.io/offcut-store/" target="_blank" rel="noopener">
+          <div class="pc-img"><span class="pc-tag">Concept</span><img src="assets/img/offcut.jpg" alt="OFFCUT storefront home page" loading="lazy"></div>
+          <div class="pc-body">
+            <div class="pc-top"><span class="mono">02 — Concept storefront</span><span class="mono" style="color:var(--grey-2)">Streetwear</span></div>
+            <h3>Offcut</h3>
+            <span class="pc-fact">Black and lime. Cut from the rest.</span>
+            <span class="pc-go">Open ↗</span>
+          </div>
+        </a>
+        <a class="pcard" href="https://alifathy20071010-eng.github.io/tolerance-store/" target="_blank" rel="noopener">
+          <div class="pc-img"><span class="pc-tag">Concept</span><img src="assets/img/tolerance.jpg" alt="TOLERANCE storefront home page" loading="lazy"></div>
+          <div class="pc-body">
+            <div class="pc-top"><span class="mono">03 — Concept storefront</span><span class="mono" style="color:var(--grey-2)">Tools</span></div>
+            <h3>Tolerance</h3>
+            <span class="pc-fact">Light, engineered, one orange accent. Measure twice.</span>
+            <span class="pc-go">Open ↗</span>
+          </div>
+        </a>
+        <a class="pcard" href="https://alifathy20071010-eng.github.io/volta-store/" target="_blank" rel="noopener">
+          <div class="pc-img"><span class="pc-tag">Concept</span><img src="assets/img/volta.jpg" alt="VOLTA storefront home page" loading="lazy"></div>
+          <div class="pc-body">
+            <div class="pc-top"><span class="mono">04 — Concept storefront</span><span class="mono" style="color:var(--grey-2)">Lighting</span></div>
+            <h3>Volta</h3>
+            <span class="pc-fact">A lamp you can turn in the browser. Three.js.</span>
+            <span class="pc-go">Open ↗</span>
+          </div>
+        </a>
+        <a class="pcard" href="https://alifathy20071010-eng.github.io/seventeen-grams-store/" target="_blank" rel="noopener">
+          <div class="pc-img"><span class="pc-tag">Concept</span><img src="assets/img/grams.jpg" alt="SEVENTEEN GRAMS storefront home page" loading="lazy"></div>
+          <div class="pc-body">
+            <div class="pc-top"><span class="mono">05 — Concept storefront</span><span class="mono" style="color:var(--grey-2)">Coffee</span></div>
+            <h3>Seventeen grams</h3>
+            <span class="pc-fact">Dark, warm, bag-first. The dose is the name.</span>
+            <span class="pc-go">Open ↗</span>
+          </div>
+        </a>
+        <a class="pcard" href="https://alifathy20071010-eng.github.io/extensions-gallery/" target="_blank" rel="noopener">
+          <div class="pc-img"><img src="assets/img/extensions.jpg" alt="Chrome extensions gallery home page" loading="lazy"></div>
+          <div class="pc-body">
+            <div class="pc-top"><span class="mono">06 — Browser tools</span><span class="mono" style="color:var(--grey-2)">50 builds</span></div>
+            <h3>Extensions gallery</h3>
+            <span class="pc-fact">Fifty Chrome extensions, each with a real screenshot.</span>
+            <span class="pc-go">Open ↗</span>
+          </div>
+        </a>
+        <a class="pcard" href="https://alifathy20071010-eng.github.io/madarek-landing/" target="_blank" rel="noopener">
+          <div class="pc-img"><img src="assets/img/madarek.jpg" alt="Madarek landing page" loading="lazy"></div>
+          <div class="pc-body">
+            <div class="pc-top"><span class="mono">07 — Arabic AI</span><span class="mono" style="color:var(--grey-2)">RAG</span></div>
+            <h3>Madarek</h3>
+            <span class="pc-fact">Answers that cite the page they came from.</span>
+            <span class="pc-go">Open ↗</span>
+          </div>
+        </a>
+      </div>
+    </div>
+    <div class="rail-progress"><i id="railBar"></i></div>
+  </section>
+
+  <!-- ============ CLOSING ============ -->
+  <section class="closing">
+    <div class="cl-glow"></div>
+    <span class="mono">(05) — What's next</span>
+    <h2>Builds it.<br><span class="row2">Ships it.</span></h2>
+    <div class="cl-sub">
+      <p>That's the whole method: make the thing, put it online, then keep fixing it. If you want the next one built, the door is open.</p>
+      <a class="btn-red" href="#contact">Start a project ↗</a>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact" id="contact">
+    <div class="contact-top">
+      <div>
+        <span class="mono">(06) — Contact</span>
+        <h2>Let's talk</h2>
+        <form class="form" id="form" novalidate>
+          <div class="field">
+            <label for="fname">Your name</label>
+            <input id="fname" name="name" type="text" placeholder="Name" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="femail">Email</label>
+            <input id="femail" name="email" type="email" placeholder="you@company.com" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="fmsg">What do you need?</label>
+            <textarea id="fmsg" name="message" rows="2" placeholder="A store, a site, an extension…" required></textarea>
+          </div>
+          <div class="form-foot">
+            <button class="btn-red" type="submit">Send it ↗</button>
+            <span class="mono" style="color:var(--grey-2)" id="formNote">Opens your mail app — no forms are stored here</span>
+          </div>
+        </form>
+      </div>
+
+      <div class="contact-cols">
+        <div class="ccol">
+          <span class="mono">Email</span>
+          <a href="mailto:alifathy20071010@gmail.com">alifathy20071010@gmail.com</a>
+          <small>Fastest way to reach me.</small>
+        </div>
+        <div class="ccol">
+          <span class="mono">Elsewhere</span>
+          <a href="https://github.com/alifathy20071010-eng" target="_blank" rel="noopener">GitHub ↗</a>
+          <a href="https://alifathy20071010-eng.github.io/extensions-gallery/" target="_blank" rel="noopener">Extensions gallery ↗</a>
+          <a href="https://alifathy20071010-eng.github.io/madarek-landing/" target="_blank" rel="noopener">Madarek ↗</a>
+        </div>
+        <div class="ccol">
+          <span class="mono">Based in</span>
+          <span>Egypt</span>
+          <small>Working remotely, GMT+2.</small>
+        </div>
+        <div class="ccol">
+          <span class="mono">Right now</span>
+          <span>● Available for work</span>
+          <small>Freelance builds, collabs, anything web.</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="foot">
+    <div class="foot-top">
+      <a class="foot-brand" href="#top">Ali Fathy</a>
+      <nav class="foot-nav" aria-label="Footer">
+        <a href="#top">Home</a>
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="foot-mail" href="mailto:alifathy20071010@gmail.com">alifathy20071010@gmail.com</a>
+    </div>
+    <div class="foot-bot">
+      <span>© 2026 Ali Fathy</span>
+      <span>Built by hand — HTML, CSS, JavaScript</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+</main>
+
+<script src="assets/js/site.js" defer></script>
+<script src="assets/js/redesign.js" defer></script>
+</body>
+</html>
